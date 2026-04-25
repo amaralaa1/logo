@@ -1,0 +1,361 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color:black;
+    width: 100%;
+    position: absolute; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+}
+.logo{
+    text-decoration: none;
+    color:#fff;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.8em;
+}
+.menu a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-left: 30px;
+}
+.menu a:hover{
+    color:orangered;
+}
+section{
+    padding: 100px 200px;
+
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(imag7.jpg) no-repeat;
+    background-size:  cover;
+     background-position:  center; 
+}
+.main h1{
+    color: black;
+    font-size: 1.5em;
+    font-weight: 500;
+
+}
+.main h2{
+    color:black;
+    font-size: 2em;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+.main h2 span{
+    display: inline-block;
+    margin-top: 5px;
+    color: orangered;
+    font-size:1em ;
+}
+.main h3{
+    color: black;
+    font-size: 0.8em;
+    margin: 30px;
+    
+}
+.main-btn{
+    color: #fff;
+    background-color: black;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 600;
+    display:inline-block;
+    padding: 0.9375em 2.1875em;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: 1s ease;
+}
+.main-btn:hover{
+    background-color: orangered;
+    transform: scale(1.1);
+}
+.object{
+        background-color:black;
+}
+.title{
+    color: orangered;
+        display: flex;
+        font-size: 3em;
+        align-items: center;
+        justify-content: space-between;
+        font-weight: 800;
+        margin-bottom: 50px;
+        margin-left: 500px;
+       
+}
+.product{
+    color: #fff;
+        display: flex;
+        font-size: 1em;
+        justify-content: space-between;
+        font-weight: 800;
+        align-items: center;
+        margin-left: 400px;
+        padding-bottom: 400px;
+
+}
+    .title {
+        display: flex;
+        justify-content: center;
+        color: orangered;
+        font-size: 4em;
+        font-weight: 800;
+        margin-bottom: 70px;
+        margin: auto;
+    }
+    .div{
+        display: flex;
+        justify-content: center;
+        color: #fff;
+        font-size: 2em;
+        font-weight: 400;
+        margin-bottom: 70px;
+    }
+    .about{
+       width: 100%;
+       min-height: 100vh;
+       display: flex;
+       align-items: center;
+       background: url(imag5.jpg) no-repeat ;
+       background-size: cover;
+       background-attachment: fixed;
+       padding: 1px 100px;
+    }
+    .about h1{
+        color: black;
+        font-size: 2em;
+        margin-top: 10px;
+        margin-bottom: 30px;
+     
+    }
+    .about h1 span{
+        color: #f5773d;
+        font-size: 1em;
+        display: inline-block;
+        margin-top: 5px;
+    }
+    .about h2{
+        color: black;
+        font-size: 1em;
+        font-weight: 200;
+    }
+    .about h3{
+        margin: 30px;
+        color: black;
+        font-size:0.8em ;
+    }
+    .about-btn{
+        color: #fff;
+        background-color: black;
+        text-decoration: none;
+        font-size: 1em;
+        font-weight: 600;
+        display:inline-block;
+        padding: 0.9375em 2.1875em;
+        letter-spacing: 1px;
+        border-radius: 15px;
+        margin-bottom: 40px;
+        transition: 1s ease;
+    }
+    .about-btn:hover{
+        background-color: orangered;
+        transform: scale(1.1);
+        -webkit-transform: scale(1.1);
+        -moz-transform: scale(1.1);
+        -ms-transform: scale(1.1);
+        -o-transform: scale(1.1);
+}
+    
+    .content{
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .projects{
+        background-color:black;
+
+    }
+    .projects.content{
+        margin-top: 30px;
+    }
+    .project-card{
+
+        background-color: #fff;
+        border: 1px solid #fff;
+        min-height: 20em;
+        width: 23em;
+        overflow: hidden;
+        border-radius: 10px;
+        margin: 20px;
+    }
+    .project-card:hover .project-image{
+        opacity: 0.9;
+    }
+    .project-image img{
+        width: 100%;
+    }
+    .project-info{
+        padding: 1em;
+    }
+    .project-info h1{
+        color: black;
+        font-size: 0.8em;
+        padding-bottom: 20px;
+    } 
+    .project-category{
+        font-size: 1.5em;
+        color: black;
+        padding-bottom: 20px;
+    }
+    .project-title{
+        color: orangered;
+        display: flex;
+        font-size: 2em;
+        justify-content: space-between;
+        font-weight: 800;
+        padding-bottom: 20px;
+    }
+    .social-icons a{
+        color: orangered;
+        font-size: 2em;
+        padding: 0 3px 0 0;
+        margin-left: 60px;
+    }
+    
+    .container{
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: url(imag6.jpg) no-repeat ;
+        background-size: cover;
+        background-attachment: fixed;
+        padding: 1px 100px;
+        
+    }
+    .container h1{
+        color: black;
+        font-size: 2em;
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+    .container h1 span{
+        color: #f5773d;
+        font-size: 1em;
+        display: inline-block;
+        margin-top: 5px;
+    }
+    .container h2{
+        color: black;
+        font-size: 1em;
+        font-weight: 200;
+    }
+    .container h3{
+        margin: 30px;
+        color: black;
+        font-size:0.8em ;
+    }
+    .container-btn{
+        color: #fff;
+        background-color: black;
+        text-decoration: none;
+        font-size: 1em;
+        font-weight: 600;
+        display:inline-block;
+        padding: 0.9375em 2.1875em;
+        letter-spacing: 1px;
+        border-radius: 15px;
+        margin-bottom: 40px;
+        transition: 1s ease;
+    }
+    .container-btn:hover{
+        background-color: orangered;
+        transform: scale(1.1);
+    }
+
+
+    .card-contact{
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: url(imag8.jpg) no-repeat;
+        background-size:  cover;
+        background-attachment: fixed;
+    }
+    .card-contact h1{
+        color: black;
+        font-size: 4em;
+        font-weight: 500;
+        padding-left: 800px;
+    
+    }
+    .info h2 span{
+        color:orangered;
+        font-size: 2em;
+         padding-left: 800px;
+    }
+    .info h3 span{
+        color:orangered;
+        font-size: 2em;
+        font-weight: 800;
+    }
+    .card-contact h3{
+        color: black;
+        font-size: 0.8em;
+        margin: 30px;
+        padding-left: 800px;
+        
+    }
+    .contact-btn{
+        color: #fff;
+        background-color: black;
+        text-decoration: none;
+        font-size: 1em;
+        font-weight: 600;
+        display:inline-block;
+        padding: 0.9375em 2.1875em;
+        letter-spacing: 1px;
+        border-radius: 15px;
+        margin-bottom: 40px;
+        transition: 1s ease;
+        margin-left: 800px;
+    }
+    .contact-btn:hover{
+        background-color: orangered;
+        transform: scale(1.1);
+    }
+    .footer{
+        background-color:#333333;
+        color: #fff;
+        padding: 2em;
+        display: block;
+        text-align: center;
+        justify-content: space-between;
+    }
+    .footer-icons{
+        color: #ffffff;
+        font-size: 1em;
+    }
+    .footer-title{
+        font-size: 1em;
+        color: #adcce9;
+        margin-top:60px;       
+}
